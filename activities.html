@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>กิจกรรมและเกียรติบัตร | Portfolio ภาณุวิชญ์ ตุมชาติ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Prompt', 'sans-serif'] } } } }</script>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800">
+
+  <!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-blue-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-blue-900 text-lg">ภาณุวิชญ์ <span class="text-sky-500">Portfolio</span></a>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-blue-50 text-blue-900" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent p-4 md:p-0 shadow md:shadow-none gap-1 text-sm font-medium">
+        <li><a href="index.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-4 py-2 rounded-lg bg-blue-900 text-white">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="bg-gradient-to-r from-blue-900 to-sky-600 text-white py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-3xl md:text-4xl font-bold">กิจกรรมและเกียรติบัตร</h1>
+      <p class="text-blue-100 mt-2">ประสบการณ์นอกห้องเรียนและความสำเร็จที่ได้รับ</p>
+    </div>
+  </section>
+
+  <!-- ===== แกลเลอรีกิจกรรม ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-2xl font-bold text-blue-900 mb-1">แกลเลอรีกิจกรรม</h2>
+    <p class="text-slate-500 mb-6">ค่ายวิชาการ จิตอาสา และกิจกรรมของโรงเรียน (คลิกที่รูปเพื่อขยาย)</p>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+
+      <figure class="lightbox-item cursor-pointer group overflow-hidden rounded-2xl relative">
+        <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity1.jpg -->
+        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ"
+             onerror="this.onerror=null;this.src='https://placehold.co/800x800/dbeafe/1e3a8a?text=Activity+1'" class="w-full aspect-square object-cover group-hover:scale-105 transition duration-300">
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent text-white text-sm p-3">ค่ายวิชาการ</figcaption>
+      </figure>
+
+      <figure class="lightbox-item cursor-pointer group overflow-hidden rounded-2xl relative">
+        <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity2.jpg -->
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมกลุ่ม"
+             onerror="this.onerror=null;this.src='https://placehold.co/800x800/dbeafe/1e3a8a?text=Activity+2'" class="w-full aspect-square object-cover group-hover:scale-105 transition duration-300">
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent text-white text-sm p-3">กิจกรรมกลุ่มสัมพันธ์</figcaption>
+      </figure>
+
+      <figure class="lightbox-item cursor-pointer group overflow-hidden rounded-2xl relative">
+        <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity3.jpg -->
+        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="จิตอาสา"
+             onerror="this.onerror=null;this.src='https://placehold.co/800x800/dbeafe/1e3a8a?text=Activity+3'" class="w-full aspect-square object-cover group-hover:scale-105 transition duration-300">
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent text-white text-sm p-3">กิจกรรมจิตอาสา</figcaption>
+      </figure>
+
+      <figure class="lightbox-item cursor-pointer group overflow-hidden rounded-2xl relative">
+        <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity4.jpg -->
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="อบรมสัมมนา"
+             onerror="this.onerror=null;this.src='https://placehold.co/800x800/dbeafe/1e3a8a?text=Activity+4'" class="w-full aspect-square object-cover group-hover:scale-105 transition duration-300">
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent text-white text-sm p-3">อบรมสัมมนาวิชาการ</figcaption>
+      </figure>
+
+      <figure class="lightbox-item cursor-pointer group overflow-hidden rounded-2xl relative">
+        <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5: images/activity5.jpg -->
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="ทำงานเป็นทีม"
+             onerror="this.onerror=null;this.src='https://placehold.co/800x800/dbeafe/1e3a8a?text=Activity+5'" class="w-full aspect-square object-cover group-hover:scale-105 transition duration-300">
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent text-white text-sm p-3">ประชุมวางแผนโครงการ</figcaption>
+      </figure>
+
+      <figure class="lightbox-item cursor-pointer group overflow-hidden rounded-2xl relative">
+        <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6: images/activity6.jpg -->
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมในห้องเรียน"
+             onerror="this.onerror=null;this.src='https://placehold.co/800x800/dbeafe/1e3a8a?text=Activity+6'" class="w-full aspect-square object-cover group-hover:scale-105 transition duration-300">
+        <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent text-white text-sm p-3">กิจกรรมในห้องเรียน</figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  <!-- ===== เกียรติบัตร ===== -->
+  <section class="bg-white py-14">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-blue-900 mb-1">เกียรติบัตร</h2>
+      <p class="text-slate-500 mb-6">รางวัลและเกียรติบัตรที่ได้รับ (คลิกที่รูปเพื่อขยาย)</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <figure class="lightbox-item cursor-pointer bg-blue-50 rounded-2xl p-3 hover:shadow-lg transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 1: images/cert1.jpg -->
+          <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1000&q=80" alt="เกียรติบัตร 1"
+               onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dbeafe/1e3a8a?text=Certificate+1'" class="w-full aspect-[4/3] object-cover rounded-xl">
+          <figcaption class="text-center text-sm font-medium text-blue-900 mt-3">ชนะเลิศ โครงงานวิทยาศาสตร์ ระดับโรงเรียน</figcaption>
+        </figure>
+
+        <figure class="lightbox-item cursor-pointer bg-blue-50 rounded-2xl p-3 hover:shadow-lg transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 2: images/cert2.jpg -->
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80" alt="เกียรติบัตร 2"
+               onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dbeafe/1e3a8a?text=Certificate+2'" class="w-full aspect-[4/3] object-cover rounded-xl">
+          <figcaption class="text-center text-sm font-medium text-blue-900 mt-3">เข้าร่วมค่ายวิชาการคอมพิวเตอร์</figcaption>
+        </figure>
+
+        <figure class="lightbox-item cursor-pointer bg-blue-50 rounded-2xl p-3 hover:shadow-lg transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 3: images/cert3.jpg -->
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=80" alt="เกียรติบัตร 3"
+               onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dbeafe/1e3a8a?text=Certificate+3'" class="w-full aspect-[4/3] object-cover rounded-xl">
+          <figcaption class="text-center text-sm font-medium text-blue-900 mt-3">เกียรติบัตรจิตอาสาพัฒนาชุมชน</figcaption>
+        </figure>
+
+        <figure class="lightbox-item cursor-pointer bg-blue-50 rounded-2xl p-3 hover:shadow-lg transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 4: images/cert4.jpg -->
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=80" alt="เกียรติบัตร 4"
+               onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dbeafe/1e3a8a?text=Certificate+4'" class="w-full aspect-[4/3] object-cover rounded-xl">
+          <figcaption class="text-center text-sm font-medium text-blue-900 mt-3">ผ่านการอบรมการเขียนโปรแกรม Python</figcaption>
+        </figure>
+
+        <figure class="lightbox-item cursor-pointer bg-blue-50 rounded-2xl p-3 hover:shadow-lg transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 5: images/cert5.jpg -->
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1000&q=80" alt="เกียรติบัตร 5"
+               onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dbeafe/1e3a8a?text=Certificate+5'" class="w-full aspect-[4/3] object-cover rounded-xl">
+          <figcaption class="text-center text-sm font-medium text-blue-900 mt-3">รางวัลการนำเสนอบทความวิชาการ</figcaption>
+        </figure>
+
+        <figure class="lightbox-item cursor-pointer bg-blue-50 rounded-2xl p-3 hover:shadow-lg transition">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 6: images/cert6.jpg -->
+          <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=1000&q=80" alt="เกียรติบัตร 6"
+               onerror="this.onerror=null;this.src='https://placehold.co/1000x750/dbeafe/1e3a8a?text=Certificate+6'" class="w-full aspect-[4/3] object-cover rounded-xl">
+          <figcaption class="text-center text-sm font-medium text-blue-900 mt-3">ผลการสอบวัดความรู้ภาษาอังกฤษ</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 flex items-center justify-center p-4">
+    <button id="lbClose" class="absolute top-4 right-5 text-white text-4xl leading-none" aria-label="ปิด">×</button>
+    <button id="lbPrev" class="absolute left-3 md:left-6 text-white text-4xl px-3" aria-label="ก่อนหน้า">‹</button>
+    <button id="lbNext" class="absolute right-3 md:right-6 text-white text-4xl px-3" aria-label="ถัดไป">›</button>
+    <figure class="max-w-4xl w-full text-center">
+      <img id="lbImg" src="" alt="" class="max-h-[80vh] w-auto mx-auto rounded-lg object-contain">
+      <figcaption id="lbCap" class="text-white mt-3 text-sm"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-blue-900 text-blue-100">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-3 text-sm">
+      <p>© 2026 นายภาณุวิชญ์ ตุมชาติ • โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+      <div class="flex gap-4">
+        <a href="about.html" class="hover:text-white">ประวัติ</a>
+        <a href="projects.html" class="hover:text-white">ผลงาน</a>
+        <a href="activities.html" class="hover:text-white">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-white">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('hidden');
+    });
+
+    // Lightbox
+    var items = Array.prototype.slice.call(document.querySelectorAll('.lightbox-item'));
+    var lb = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lbImg');
+    var lbCap = document.getElementById('lbCap');
+    var current = 0;
+
+    function show(i) {
+      current = (i + items.length) % items.length;
+      var img = items[current].querySelector('img');
+      var cap = items[current].querySelector('figcaption');
+      lbImg.src = img.src.replace(/w=\d+/, 'w=1600');
+      lbImg.alt = img.alt;
+      lbCap.textContent = cap ? cap.textContent : '';
+    }
+    function open(i) { show(i); lb.classList.remove('hidden'); document.body.classList.add('overflow-hidden'); }
+    function close() { lb.classList.add('hidden'); document.body.classList.remove('overflow-hidden'); }
+
+    items.forEach(function (el, i) { el.addEventListener('click', function () { open(i); }); });
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', function (e) { e.stopPropagation(); show(current - 1); });
+    document.getElementById('lbNext').addEventListener('click', function (e) { e.stopPropagation(); show(current + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
+  </script>
+</body>
+</html>

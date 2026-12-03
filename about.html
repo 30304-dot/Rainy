@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Portfolio ภาณุวิชญ์ ตุมชาติ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Prompt', 'sans-serif'] } } } }</script>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800">
+
+  <!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-blue-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-blue-900 text-lg">ภาณุวิชญ์ <span class="text-sky-500">Portfolio</span></a>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-blue-50 text-blue-900" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent p-4 md:p-0 shadow md:shadow-none gap-1 text-sm font-medium">
+        <li><a href="index.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-4 py-2 rounded-lg bg-blue-900 text-white">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50 hover:text-blue-900">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== หัวข้อหน้า ===== -->
+  <section class="bg-gradient-to-r from-blue-900 to-sky-600 text-white py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-3xl md:text-4xl font-bold">ประวัติส่วนตัว</h1>
+      <p class="text-blue-100 mt-2">เรียนรู้เกี่ยวกับตัวฉัน การศึกษา และเป้าหมาย</p>
+    </div>
+  </section>
+
+  <!-- ===== ข้อมูลหลัก ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-5 gap-10">
+    <div class="md:col-span-2">
+      <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about.jpg -->
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80"
+           alt="บรรยากาศการเรียน" onerror="this.onerror=null;this.src='https://placehold.co/800x800/dbeafe/1e3a8a?text=About'"
+           class="w-full aspect-square object-cover rounded-3xl shadow-lg">
+    </div>
+    <div class="md:col-span-3 space-y-8">
+      <div>
+        <h2 class="text-2xl font-bold text-blue-900 mb-3">ข้อมูลส่วนตัว</h2>
+        <p class="text-slate-600 leading-relaxed">
+          ผม นายภาณุวิชญ์ ตุมชาติ เป็นนักเรียนที่รักการเรียนรู้เทคโนโลยีและการแก้ปัญหา
+          ชอบลงมือทำโครงงานและทำงานร่วมกับผู้อื่น มีความมุ่งมั่นที่จะพัฒนาตัวเองอย่างต่อเนื่อง
+          <!-- แก้ไขข้อความแนะนำตัวให้เป็นเรื่องของคุณ -->
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-blue-900 mb-3">ข้อมูลการศึกษา</h2>
+        <ul class="space-y-3">
+          <li class="bg-white rounded-xl p-4 shadow-sm border-l-4 border-sky-500">
+            <p class="font-semibold text-blue-900">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+            <p class="text-sm text-slate-500">ชั้นมัธยมศึกษาปีที่ 4–6 (แผนการเรียน วิทย์-คณิต) • 2567 – ปัจจุบัน</p>
+          </li>
+          <li class="bg-white rounded-xl p-4 shadow-sm border-l-4 border-blue-300">
+            <p class="font-semibold text-blue-900">ชั้นมัธยมศึกษาตอนต้น</p>
+            <p class="text-sm text-slate-500"><!-- แก้ไขชื่อโรงเรียนเดิมและปีที่จบ --> โรงเรียนเดิมของคุณ • จบการศึกษาปี 2566</p>
+          </li>
+        </ul>
+        <div class="mt-4 inline-flex items-center gap-3 bg-blue-900 text-white rounded-xl px-5 py-3">
+          <span class="text-sm">เกรดเฉลี่ยสะสม (GPAX)</span>
+          <span class="text-3xl font-bold">3.85</span><!-- แก้ไข GPAX จริง -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Statement of Purpose ===== -->
+  <section class="bg-white py-14">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl font-bold text-blue-900 mb-4">Statement of Purpose</h2>
+      <div class="bg-blue-50 border border-blue-100 rounded-2xl p-6 md:p-8 text-slate-700 leading-relaxed space-y-4">
+        <!-- แก้ไขข้อความด้านล่างเป็นเรื่องราวและเหตุผลของคุณเอง -->
+        <p>ผมสนใจด้านวิศวกรรมคอมพิวเตอร์เพราะเชื่อว่าเทคโนโลยีสามารถช่วยแก้ปัญหาในชีวิตประจำวันได้จริง
+        จากการพัฒนาแอปจัดตารางอ่านหนังสือให้เพื่อนในห้อง ทำให้ผมเห็นว่าเครื่องมือเล็กๆ สามารถสร้างผลลัพธ์ที่ดีได้</p>
+        <p>ตลอดการเรียนในระดับมัธยมปลาย ผมเข้าร่วมค่ายวิชาการ โครงงานวิทยาศาสตร์ และกิจกรรมจิตอาสา
+        ซึ่งช่วยพัฒนาทักษะการคิดวิเคราะห์ การทำงานเป็นทีม และความรับผิดชอบ</p>
+        <p>เป้าหมายของผมคือเรียนรู้ความรู้เชิงลึกในมหาวิทยาลัย และนำไปสร้างนวัตกรรมที่เป็นประโยชน์ต่อสังคม</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-2xl font-bold text-blue-900 mb-6">ทักษะความสามารถ</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl p-5 shadow-sm text-center">
+        <div class="text-4xl mb-2">💻</div>
+        <h3 class="font-semibold text-blue-900">การเขียนโปรแกรม</h3>
+        <p class="text-sm text-slate-500 mt-1">HTML, CSS, JavaScript, Python</p>
+        <div class="h-2 bg-blue-100 rounded-full mt-3"><div class="h-2 bg-sky-500 rounded-full w-4/5"></div></div>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm text-center">
+        <div class="text-4xl mb-2">🔬</div>
+        <h3 class="font-semibold text-blue-900">วิทยาศาสตร์และการทดลอง</h3>
+        <p class="text-sm text-slate-500 mt-1">ออกแบบการทดลอง วิเคราะห์ผล</p>
+        <div class="h-2 bg-blue-100 rounded-full mt-3"><div class="h-2 bg-sky-500 rounded-full w-3/4"></div></div>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm text-center">
+        <div class="text-4xl mb-2">🤝</div>
+        <h3 class="font-semibold text-blue-900">ทำงานเป็นทีม</h3>
+        <p class="text-sm text-slate-500 mt-1">ภาวะผู้นำ การสื่อสาร</p>
+        <div class="h-2 bg-blue-100 rounded-full mt-3"><div class="h-2 bg-sky-500 rounded-full w-11/12"></div></div>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm text-center">
+        <div class="text-4xl mb-2">🌐</div>
+        <h3 class="font-semibold text-blue-900">ภาษาอังกฤษ</h3>
+        <p class="text-sm text-slate-500 mt-1">อ่าน เขียน พูด ในระดับดี</p>
+        <div class="h-2 bg-blue-100 rounded-full mt-3"><div class="h-2 bg-sky-500 rounded-full w-2/3"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-blue-900 text-blue-100 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-3 text-sm">
+      <p>© 2026 นายภาณุวิชญ์ ตุมชาติ • โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+      <div class="flex gap-4">
+        <a href="about.html" class="hover:text-white">ประวัติ</a>
+        <a href="projects.html" class="hover:text-white">ผลงาน</a>
+        <a href="activities.html" class="hover:text-white">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-white">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
